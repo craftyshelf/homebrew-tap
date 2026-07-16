@@ -1,6 +1,6 @@
 cask "seclogin" do
-  version "0.1.0"
-  sha256 "652dff081c284e27c09220514ed503558eb590c15127ecb781c7b8fc32204635"
+  version "0.1.1"
+  sha256 "47c651d2257621597ffed929739a574df99b65c3bfdbfb3c5596f7fef3c95c03"
 
   url "https://github.com/craftyshelf/homebrew-tap/releases/download/v#{version}/seclogin_universal.dmg"
   name "seclogin"
